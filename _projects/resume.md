@@ -31,4 +31,4 @@ The project is open for contributions: anyone can add their own resume by openin
 
 - **Repository:** [github.com/SlavaBuchnev/Resume](https://github.com/SlavaBuchnev/Resume)
 - **Live site:** [slavabuchnev.github.io/Resume](https://slavabuchnev.github.io/Resume/)
-- **My resume (PDF):** [index.pdf](https://slavabuchnev.github.io/Resume/index.pdf)
+- **My resume (PDF):** [resume_google-classic_ru.pdf](https://slavabuchnev.github.io/Resume/v.s.buchnev/resume_google-classic_ru.pdf)

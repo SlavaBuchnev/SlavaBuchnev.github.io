@@ -25,5 +25,5 @@ More on the [Projects page](/projects/).
 ## Links
 
 - **GitHub:** [SlavaBuchnev](https://github.com/SlavaBuchnev)
-- **Resume (PDF):** [open](https://slavabuchnev.github.io/Resume/index.pdf)
+- **Resume (PDF):** [open](https://slavabuchnev.github.io/Resume/v.s.buchnev/resume_google-classic_ru.pdf)
 - **Blog:** [posts](/posts/)

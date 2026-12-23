@@ -32,4 +32,3 @@ description: |
 
 - **Repository:** [github.com/SlavaBuchnev/cf-analysis](https://github.com/SlavaBuchnev/cf-analysis)
 - **Docker image:** `ghcr.io/slavabuchnev/cf-analysis:latest`
-- **Live demo:** [cf-analysis.up.railway.app](https://cf-analysis.up.railway.app/)
